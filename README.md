@@ -1,35 +1,28 @@
 # Portfolio · Tayyar Eren
 
-Persönliche Website von Tayyar Eren, Fachinformatiker für Systemintegration und Mitarbeiter im IT-Support bei wiko. Die Seite verbindet IT, Betriebswirtschaft und praktische Berufserfahrung.
+Persönliche Website von Tayyar Eren, Fachinformatiker für Systemintegration (IHK) im IT-Support 1st/2nd Level bei der wiko Software GmbH in Freiburg.
 
-[Website öffnen](https://tayyareren.github.io/portfolio/)
+**Website:** [tayyareren.github.io/portfolio](https://tayyareren.github.io/portfolio/) · **Lebenslauf:** [online ansehen](https://tayyareren.github.io/portfolio/lebenslauf.html)
 
-## Start
-
-1. Repository über **Code → Download ZIP** herunterladen und entpacken.
-2. `index.html` in einem aktuellen Browser öffnen.
-
-HTML, CSS und JavaScript liegen gemeinsam in einer Datei. Ein Build-Schritt ist nicht erforderlich.
-
-## Dateien
+## Inhalt
 
 | Datei | Bedeutung |
 | --- | --- |
-| `index.html` | Einstieg in die Portfolio-Website |
-| `index` | Weitere vorhandene Portfolio-Fassung ohne Dateiendung |
+| `index.html` | Portfolio mit Werdegang, Kompetenzen, Projekten, Abschlüssen und Kontakt |
+| `lebenslauf.html` | Lebenslauf im A4-Layout – im Browser über „Als PDF speichern“ druckbar |
+| `foto.svg` | Profilfoto, von beiden Seiten verwendet |
 
 ## Funktionen
 
-- Deutsch und Englisch
+- Deutsch und Englisch umschaltbar
 - Helles und dunkles Farbschema
-- Bereiche für Werdegang, Kompetenzen, Projekte und Kontakt
-- Layout für unterschiedliche Bildschirmgrößen
+- Responsives Layout für Desktop und Smartphone
+- Keine Abhängigkeiten und kein Build-Schritt – reines HTML, CSS und JavaScript
 
-## Stand und Varianten
+## Lokal öffnen
 
-Die Datei `index.html` war vor der Aktualisierung des Berufsprofils am 03.10.2026 inhaltlich identisch mit den Dateien in [Portfolio-Eren](https://github.com/TayyarEren/Portfolio-Eren) und [tayyar-CV_1](https://github.com/TayyarEren/tayyar-CV_1).
-Dieses Repository dient als zentraler Einstieg für die Portfolio-Varianten.
+Repository herunterladen und `index.html` im Browser öffnen.
 
-**Offene Punkte:** Die eingebundene Bilddatei `Bilder/tayyarerenPortfolio.png` fehlt im Repository. Das Berufsprofil dieser Hauptfassung wurde auf Fachinformatiker für Systemintegration und IT-Support bei wiko aktualisiert.
+## Datenschutz
 
-[Projektübersicht](https://github.com/TayyarEren/tayyareren/blob/main/PROJEKTE.md) · [GitHub-Profil](https://github.com/TayyarEren/)
+Auf der öffentlichen Website stehen bewusst nur E-Mail, LinkedIn und GitHub als Kontaktwege. Zeugnisse werden auf Anfrage per E-Mail versendet.
